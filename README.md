@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🪨 Hey, ich bin Steini (Keule)! 👋</h1>
+  <h1>🦕 Hey, ich bin Steini (Keule) – der Kopf hinter DinoScript! 🦖</h1>
   <p><b>🎮 Roleplay-Fan | angehender Lua-Scripter 💻</b></p>
 </div>
 
