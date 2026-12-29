@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>🦕 Hey, ich bin Steini (Keule) 
-    – der Kopf hinter DinoKompass-Systems! – 🦖</h1>
+  <h1> Hey, ich bin Steini (Keule)<br>
+     der Kopf hinter<br>–🦕  DinoKompass-Systems! 🦖– </h1>
   <p><b>🎮 Roleplay-Fan | angehender Lua-Scripter 💻</b></p>
 </div>
 
